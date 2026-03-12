@@ -1,0 +1,589 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+}
+
+.header {
+    background-color: #12022f;
+    padding: 10px 40px;
+    color: white;
+    line-height: 2;
+}
+
+.nav-menu {
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+
+}
+
+.nav-menu ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+.left {
+    margin-left: 70px;
+}
+
+.right {
+    margin-right: 70px;
+}
+
+.icon {
+    gap: 14px;
+    display: flex;
+    font-size: 15px;
+    justify-content: center;
+    text-align: center;
+}
+
+.left-menu li,
+.right-menu li {
+    color: white;
+    font-size: 15px;
+}
+
+.active {
+    color: #6edfff;
+}
+
+.right-menu i {
+    color: #fff;
+}
+
+.navbar {
+    position: absolute;
+    top: 74px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 19%;
+}
+
+.logo img {
+    height: 90px;
+}
+
+.search {
+    margin-left: 104px;
+}
+
+.navbar nav ul {
+    display: flex;
+    gap: 48px;
+    list-style: none;
+    justify-content: center;
+    align-items: center;
+}
+
+.navbar nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+}
+
+.container1 {
+    background: url("..//image/kingester container image.webp");
+    height: 1000px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+}
+
+.content1 {
+    position: relative;
+    text-align: center;
+    color: white;
+    margin-top: 210px;
+}
+
+.content1 p {
+    font-size: 20px;
+    margin-top: 14px;
+    letter-spacing: 2px;
+}
+
+.content1 h1 {
+    font-size: 100px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.discover-now p {
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-top: 180px;
+}
+
+.content1::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 1px;
+    height: 115px;
+    background-color: #ececec;
+}
+
+.content1::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    width: 1px;
+    height: 155px;
+    background-color: #ececec;
+}
+
+.content1::before {
+    bottom: 101%;
+}
+
+.content1::after {
+    top: 562px;
+}
+
+.experience {
+    text-align: center;
+    width: 684px;
+    padding: 8% 27%;
+}
+
+.heading1 {
+    letter-spacing: 1px;
+    color: #8c8c8c;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.heading2 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.description {
+    font-size: 18px;
+    line-height: 2;
+    color: #333;
+    margin-bottom: 40px;
+}
+
+.learn-more {
+    text-decoration: none;
+    color: #494949;
+    font-weight: bold;
+    letter-spacing: 1px;
+    border-bottom: 2px solid #000000;
+    border-width: 1px;
+}
+
+.benifits {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(40%, 1fr));
+    gap: 40px;
+    width: 1200px;
+    margin: auto;
+}
+
+.card-1 img {
+    width: 100%;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.card-1 h3 {
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    font-size: 20px;
+    padding: 15px 0;
+}
+
+.card-1 p {
+    font-size: 14px;
+    color: #555;
+    margin-bottom: 15px;
+    padding: 15px 0;
+    font-size: 18px;
+}
+
+.card-1 a {
+    font-size: 15px;
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+    padding: 15px 0;
+}
+
+.admissions {
+    position: relative;
+    background: url("..//image/kingster\ university.jpg");
+    height: 710px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    margin-top: 100px;
+}
+
+.container2 {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 550px;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.content2 {
+    position: relative;
+    text-align: center;
+    color: white;
+    margin-bottom: 150px;
+}
+
+.content2 p {
+    font-size: 20px;
+}
+
+.content2 h3 {
+    font-size: 60px;
+}
+
+.button {
+    background-color: #14c1fb;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 100px;
+    border-radius: 5px;
+}
+
+.curriculum {
+    display: flex;
+    justify-content: space-between;
+    padding: 80px;
+    position: relative;
+    bottom: 80px;
+}
+
+.curriculum-content {
+    width: 43%;
+    padding-right: 174px;
+}
+
+.curriculum-content h5 {
+    color: #999;
+    font-size: 14px;
+}
+
+.curriculum-content h1 {
+    font-size: 42px;
+    margin: 20px 0;
+    line-height: 1.2;
+}
+
+.curriculum-content p {
+    font-size: 18px;
+    color: #333;
+    line-height: 1.7;
+}
+
+.university-image {
+    width: 600px;
+    position: relative;
+    right: 50px;
+}
+
+.img {
+    position: absolute;
+    border: 10px solid white;
+}
+
+.img1 {
+    top: 29px;
+    width: 112%;
+    height: 250px;
+}
+
+.img2 {
+    top: 157px;
+    right: 354px;
+    width: 53%;
+}
+
+.img3 {
+    top: 156px;
+    left: 370px;
+    width: 51%;
+}
+
+.achievements {
+    position: relative;
+    background: url("..//image/achivements.jpeg") center/cover no-repeat;
+    padding: 60px 20px;
+    color: #fff;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+}
+
+.cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.awards {
+    position: relative;
+}
+
+.awards i {
+    font-size: 50px;
+    color: #fff;
+    margin-bottom: 10px;
+    display: block;
+}
+
+.awards h2 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.awards p {
+    font-size: 18px;
+    color: #66ccff;
+}
+
+.teachers {
+    padding: 40px;
+    text-align: center;
+    justify-content: center;
+}
+
+.title {
+    font-size: 14px;
+    color: #888;
+    margin-top: 40px;
+}
+
+.title-1 {
+    font-size: 50px;
+    margin-top: 10px;
+}
+
+.professors {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card-2 {
+    margin-top: 50px;
+}
+
+
+.latest-news {
+    background-color: #f2f2f2;
+    margin-top: 30px;
+    height: 850px;
+}
+
+.heading3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 85px;
+}
+
+.left1 {
+    margin-left: 100px;
+    margin-top: 275px;
+}
+
+.right1 {
+    margin-right: 100px;
+    margin-top: 275px;
+}
+
+.left1 .title-2 {
+    font-size: 14px;
+    color: #888;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.left1 h2 {
+    font-size: 36px;
+    font-weight: normal;
+    line-height: 1.4;
+}
+
+.visit-blog {
+    font-size: 14px;
+    text-decoration: none;
+    color: #000;
+    border-bottom: 1px solid #000;
+    font-weight: bold;
+}
+
+.latest-cards {
+    display: flex;
+    gap: 190px;
+    justify-content: center;
+}
+
+.card-3 {
+    background-color: #fff;
+    width: 37%;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+    text-align: left;
+}
+
+.card-3 img {
+    width: 100%;
+    height: 360px;
+}
+
+.content3 {
+    padding: 20px;
+}
+
+.date,
+.category {
+    font-size: 12px;
+    color: #888;
+    text-transform: uppercase;
+    margin: 4px 0;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: normal;
+    margin: 15px 0;
+    line-height: 1px;
+}
+
+.read-more {
+    font-size: 13px;
+    font-weight: bold;
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.dots {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.dot {
+    height: 6px;
+    width: 6px;
+    margin: 0 4px;
+    background-color: #ccc;
+    border-radius: 50%;
+    display: inline-block
+}
+
+.dot.active {
+    background-color: #0066ff;
+    width: 8px;
+    height: 8px;
+}
+
+.events {
+    background-color: #f2f2f2;
+    margin-top: 250px;
+    height: 335px;
+    padding: 60px 155px;
+}
+
+.events h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+    line-height: 100px;
+}
+
+.view-all {
+    display: inline-block;
+    margin: 10px 0;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 1px solid #000;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.grid {
+    display: flex;
+    gap: 30px;
+}
+
+.card-4 {
+    background: #fff;
+    max-width: 32%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-4 img {
+    width: 100%;
+    height: 245px;
+}
+
+.info {
+    padding: 20px;
+    text-align: left;
+}
+
+.info .date {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 5px;
+}
+
+.info h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+}
+
+.time-location {
+    font-size: 14px;
+    color: #007BFF;
+    line-height: 1.6;
+}
+
+.time-location i {
+    margin-right: 6px;
+    color: #007BFF;
+}
+
+.other-clg {
+    margin-top: 250px;
+    padding: 0 20px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.clg-logo {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+}
+
+.clg-logo img {
+    max-height: 100px;
+}
